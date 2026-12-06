@@ -15,4 +15,8 @@ typedef struct {
   Slot *total_slots;
 } PoolAllocator;
 
+PoolAllocator *pool_new(uint64_t capacity);
+void *pool_allocate(PoolAllocator *pool);
+void pool_free(PoolAllocator *pool, void *ptr);
+
 #endif

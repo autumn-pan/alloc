@@ -5,6 +5,7 @@ project(allocatorlib C)
 add_executable(allocatorlib
   test.c
   src/arena.c
+  src/pool.c
 )
 
 target_include_directories(allocatorlib PRIVATE include)

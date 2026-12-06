@@ -4,6 +4,7 @@ allocatorlib: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o \
   CMakeFiles/allocatorlib.dir/test.c.o \
   CMakeFiles/allocatorlib.dir/src/arena.c.o \
+  CMakeFiles/allocatorlib.dir/src/pool.c.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s_asneeded.so \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s_asneeded.so \
@@ -45,6 +46,8 @@ allocatorlib: \
 CMakeFiles/allocatorlib.dir/test.c.o:
 
 CMakeFiles/allocatorlib.dir/src/arena.c.o:
+
+CMakeFiles/allocatorlib.dir/src/pool.c.o:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a:
 

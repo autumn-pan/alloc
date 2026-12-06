@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/autumn/Documents/mprojects/allocator/src/arena.c" "CMakeFiles/allocatorlib.dir/src/arena.c.o" "gcc" "CMakeFiles/allocatorlib.dir/src/arena.c.o.d"
+  "/home/autumn/Documents/mprojects/allocator/src/pool.c" "CMakeFiles/allocatorlib.dir/src/pool.c.o" "gcc" "CMakeFiles/allocatorlib.dir/src/pool.c.o.d"
   "/home/autumn/Documents/mprojects/allocator/test.c" "CMakeFiles/allocatorlib.dir/test.c.o" "gcc" "CMakeFiles/allocatorlib.dir/test.c.o.d"
   "" "allocatorlib" "gcc" "CMakeFiles/allocatorlib.dir/link.d"
   )

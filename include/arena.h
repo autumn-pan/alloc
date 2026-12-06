@@ -10,14 +10,8 @@ typedef struct {
   size_t offset;
 } ArenaAllocator;
 
-ArenaAllocator arena_new(size_t capacity);
-void *arena_allocate(ArenaAllocator arena, size_t size);
-void free_arena(ArenaAllocator arena);
+ArenaAllocator *arena_new(size_t capacity);
+void *arena_allocate(ArenaAllocator *arena, size_t size);
+void free_arena(ArenaAllocator *arena);
 
 #endif
-
-
-
-
-
-
