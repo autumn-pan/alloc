@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/allocatorlib.dir/link.d CMakeFiles/allocatorlib.dir/test.c.o CMakeFiles/allocatorlib.dir/src/arena.c.o -o allocatorlib
