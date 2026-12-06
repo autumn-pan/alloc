@@ -17,9 +17,6 @@ ArenaAllocator *arena_new(size_t capacity)
 
 void *arena_allocate(ArenaAllocator *arena, size_t size) 
 {
-  printf("flag");
-  fflush(stdout);
-
   size_t align = _Alignof(max_align_t);
   size_t ptr = (size_t)(arena->buffer + arena->offset);
   size_t aligned = (ptr + (align - 1)) & ~(align - 1);

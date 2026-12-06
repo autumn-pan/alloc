@@ -8,8 +8,6 @@ typedef struct {
   uint8_t b;
 } Numbers;
 
-
-
 void test_arena() 
 {
   ArenaAllocator *arena = arena_new(128);
@@ -44,6 +42,6 @@ void test_pool()
 
 void main()
 {
-  test_arena();
+  test_pool();
 }
 
