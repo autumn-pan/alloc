@@ -8,11 +8,11 @@
 typedef struct slot {
   struct slot *next;
   unsigned char data[SLOT_SIZE];
-} Slot;
+} PoolSlot;
 
 typedef struct {
   size_t num_slots;
-  Slot *total_slots;
+  PoolSlot *total_slots;
 } PoolAllocator;
 
 PoolAllocator *pool_new(uint64_t capacity);

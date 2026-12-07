@@ -122,9 +122,86 @@ CMakeFiles/allocatorlib.dir/src/pool.c.o: /home/autumn/Documents/mprojects/alloc
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h
 
+CMakeFiles/allocatorlib.dir/src/slab.c.o: /home/autumn/Documents/mprojects/allocator/src/slab.c \
+  /home/autumn/Documents/mprojects/allocator/include/slab.h \
+  /usr/include/alloca.h \
+  /usr/include/bits/atomic_wide_counter.h \
+  /usr/include/bits/byteswap.h \
+  /usr/include/bits/confname.h \
+  /usr/include/bits/endian.h \
+  /usr/include/bits/endianness.h \
+  /usr/include/bits/environments.h \
+  /usr/include/bits/floatn-common.h \
+  /usr/include/bits/floatn.h \
+  /usr/include/bits/getopt_core.h \
+  /usr/include/bits/getopt_posix.h \
+  /usr/include/bits/libc-header-start.h \
+  /usr/include/bits/long-double.h \
+  /usr/include/bits/mman-linux.h \
+  /usr/include/bits/mman-map-flags-generic.h \
+  /usr/include/bits/mman-shared.h \
+  /usr/include/bits/mman.h \
+  /usr/include/bits/mman_ext.h \
+  /usr/include/bits/posix_opt.h \
+  /usr/include/bits/pthreadtypes-arch.h \
+  /usr/include/bits/pthreadtypes.h \
+  /usr/include/bits/select.h \
+  /usr/include/bits/stdint-intn.h \
+  /usr/include/bits/stdint-least.h \
+  /usr/include/bits/stdint-uintn.h \
+  /usr/include/bits/stdio_lim.h \
+  /usr/include/bits/stdlib-float.h \
+  /usr/include/bits/struct_mutex.h \
+  /usr/include/bits/struct_rwlock.h \
+  /usr/include/bits/thread-shared-types.h \
+  /usr/include/bits/time64.h \
+  /usr/include/bits/timesize.h \
+  /usr/include/bits/types.h \
+  /usr/include/bits/types/FILE.h \
+  /usr/include/bits/types/__FILE.h \
+  /usr/include/bits/types/__fpos64_t.h \
+  /usr/include/bits/types/__fpos_t.h \
+  /usr/include/bits/types/__mbstate_t.h \
+  /usr/include/bits/types/__sigset_t.h \
+  /usr/include/bits/types/clock_t.h \
+  /usr/include/bits/types/clockid_t.h \
+  /usr/include/bits/types/cookie_io_functions_t.h \
+  /usr/include/bits/types/once_flag.h \
+  /usr/include/bits/types/sigset_t.h \
+  /usr/include/bits/types/struct_FILE.h \
+  /usr/include/bits/types/struct_timespec.h \
+  /usr/include/bits/types/struct_timeval.h \
+  /usr/include/bits/types/time_t.h \
+  /usr/include/bits/types/timer_t.h \
+  /usr/include/bits/typesizes.h \
+  /usr/include/bits/uintn-identity.h \
+  /usr/include/bits/unistd_ext.h \
+  /usr/include/bits/waitflags.h \
+  /usr/include/bits/waitstatus.h \
+  /usr/include/bits/wchar.h \
+  /usr/include/bits/wordsize.h \
+  /usr/include/endian.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/gnu/stubs-64.h \
+  /usr/include/gnu/stubs.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/sys/cdefs.h \
+  /usr/include/sys/mman.h \
+  /usr/include/sys/select.h \
+  /usr/include/sys/types.h \
+  /usr/include/unistd.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h
+
 CMakeFiles/allocatorlib.dir/test.c.o: /home/autumn/Documents/mprojects/allocator/test.c \
   /home/autumn/Documents/mprojects/allocator/include/arena.h \
   /home/autumn/Documents/mprojects/allocator/include/pool.h \
+  /home/autumn/Documents/mprojects/allocator/include/slab.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
   /usr/include/bits/byteswap.h \
@@ -203,6 +280,7 @@ allocatorlib: /usr/lib/Scrt1.o \
   /usr/lib/libc_nonshared.a \
   CMakeFiles/allocatorlib.dir/src/arena.c.o \
   CMakeFiles/allocatorlib.dir/src/pool.c.o \
+  CMakeFiles/allocatorlib.dir/src/slab.c.o \
   CMakeFiles/allocatorlib.dir/test.c.o
 
 
@@ -236,13 +314,35 @@ CMakeFiles/allocatorlib.dir/src/pool.c.o:
 
 /usr/lib/Scrt1.o:
 
+/usr/include/unistd.h:
+
+/usr/include/sys/mman.h:
+
+/usr/include/bits/unistd_ext.h:
+
+/usr/include/bits/posix_opt.h:
+
+/usr/include/bits/mman.h:
+
+/usr/include/bits/mman-map-flags-generic.h:
+
+/usr/include/bits/confname.h:
+
+/home/autumn/Documents/mprojects/allocator/include/slab.h:
+
 /home/autumn/Documents/mprojects/allocator/src/pool.c:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h:
 
+/usr/include/bits/getopt_posix.h:
+
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h:
 
+CMakeFiles/allocatorlib.dir/src/slab.c.o:
+
 /usr/include/sys/types.h:
+
+/usr/include/bits/environments.h:
 
 /usr/include/sys/select.h:
 
@@ -253,6 +353,8 @@ CMakeFiles/allocatorlib.dir/src/pool.c.o:
 /usr/include/bits/types/FILE.h:
 
 /usr/lib/libc_nonshared.a:
+
+/usr/include/bits/getopt_core.h:
 
 /usr/include/bits/types.h:
 
@@ -273,6 +375,8 @@ CMakeFiles/allocatorlib.dir/src/pool.c.o:
 /usr/include/features-time64.h:
 
 CMakeFiles/allocatorlib.dir/src/arena.c.o:
+
+/usr/include/bits/mman_ext.h:
 
 /usr/include/bits/stdint-intn.h:
 
@@ -295,6 +399,8 @@ CMakeFiles/allocatorlib.dir/src/arena.c.o:
 /usr/include/bits/endian.h:
 
 /usr/include/bits/types/__sigset_t.h:
+
+/usr/include/bits/mman-linux.h:
 
 /usr/include/bits/waitflags.h:
 
@@ -344,9 +450,13 @@ CMakeFiles/allocatorlib.dir/src/arena.c.o:
 
 /usr/include/string.h:
 
+/usr/include/bits/mman-shared.h:
+
 /usr/include/bits/types/locale_t.h:
 
 /usr/include/bits/types/struct_FILE.h:
+
+/home/autumn/Documents/mprojects/allocator/src/slab.c:
 
 /usr/include/bits/types/struct_timespec.h:
 

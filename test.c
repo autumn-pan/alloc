@@ -1,5 +1,6 @@
 #include "arena.h"
 #include "pool.h"
+#include "slab.h"
 
 #include <stdio.h>
 
@@ -40,8 +41,14 @@ void test_pool()
   printf("a: %i, b: %i", n2->a, n2->b);
 }
 
+void test_slab()
+{
+  Cache *cache = cache_new(10);
+  slab_new(cache);
+}
+
 void main()
 {
-  test_pool();
+  test_slab();
 }
 

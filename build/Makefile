@@ -177,6 +177,30 @@ src/pool.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/allocatorlib.dir/build.make CMakeFiles/allocatorlib.dir/src/pool.c.s
 .PHONY : src/pool.c.s
 
+src/slab.o: src/slab.c.o
+.PHONY : src/slab.o
+
+# target to build an object file
+src/slab.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/allocatorlib.dir/build.make CMakeFiles/allocatorlib.dir/src/slab.c.o
+.PHONY : src/slab.c.o
+
+src/slab.i: src/slab.c.i
+.PHONY : src/slab.i
+
+# target to preprocess a source file
+src/slab.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/allocatorlib.dir/build.make CMakeFiles/allocatorlib.dir/src/slab.c.i
+.PHONY : src/slab.c.i
+
+src/slab.s: src/slab.c.s
+.PHONY : src/slab.s
+
+# target to generate assembly for a file
+src/slab.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/allocatorlib.dir/build.make CMakeFiles/allocatorlib.dir/src/slab.c.s
+.PHONY : src/slab.c.s
+
 test.o: test.c.o
 .PHONY : test.o
 
@@ -216,6 +240,9 @@ help:
 	@echo "... src/pool.o"
 	@echo "... src/pool.i"
 	@echo "... src/pool.s"
+	@echo "... src/slab.o"
+	@echo "... src/slab.i"
+	@echo "... src/slab.s"
 	@echo "... test.o"
 	@echo "... test.i"
 	@echo "... test.s"
