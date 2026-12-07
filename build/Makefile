@@ -153,6 +153,30 @@ src/arena.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/allocatorlib.dir/build.make CMakeFiles/allocatorlib.dir/src/arena.c.s
 .PHONY : src/arena.c.s
 
+src/bump.o: src/bump.c.o
+.PHONY : src/bump.o
+
+# target to build an object file
+src/bump.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/allocatorlib.dir/build.make CMakeFiles/allocatorlib.dir/src/bump.c.o
+.PHONY : src/bump.c.o
+
+src/bump.i: src/bump.c.i
+.PHONY : src/bump.i
+
+# target to preprocess a source file
+src/bump.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/allocatorlib.dir/build.make CMakeFiles/allocatorlib.dir/src/bump.c.i
+.PHONY : src/bump.c.i
+
+src/bump.s: src/bump.c.s
+.PHONY : src/bump.s
+
+# target to generate assembly for a file
+src/bump.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/allocatorlib.dir/build.make CMakeFiles/allocatorlib.dir/src/bump.c.s
+.PHONY : src/bump.c.s
+
 src/pool.o: src/pool.c.o
 .PHONY : src/pool.o
 
@@ -237,6 +261,9 @@ help:
 	@echo "... src/arena.o"
 	@echo "... src/arena.i"
 	@echo "... src/arena.s"
+	@echo "... src/bump.o"
+	@echo "... src/bump.i"
+	@echo "... src/bump.s"
 	@echo "... src/pool.o"
 	@echo "... src/pool.i"
 	@echo "... src/pool.s"

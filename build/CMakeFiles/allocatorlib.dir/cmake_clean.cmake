@@ -2,6 +2,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/allocatorlib.dir/link.d"
   "CMakeFiles/allocatorlib.dir/src/arena.c.o"
   "CMakeFiles/allocatorlib.dir/src/arena.c.o.d"
+  "CMakeFiles/allocatorlib.dir/src/bump.c.o"
+  "CMakeFiles/allocatorlib.dir/src/bump.c.o.d"
   "CMakeFiles/allocatorlib.dir/src/pool.c.o"
   "CMakeFiles/allocatorlib.dir/src/pool.c.o.d"
   "CMakeFiles/allocatorlib.dir/src/slab.c.o"
