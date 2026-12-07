@@ -31,6 +31,7 @@ CMakeFiles/allocatorlib.dir/test.c.o: \
  /usr/include/bits/types/once_flag.h /usr/include/bits/stdlib-float.h \
  /home/autumn/Documents/mprojects/allocator/include/pool.h \
  /home/autumn/Documents/mprojects/allocator/include/slab.h \
+ /home/autumn/Documents/mprojects/allocator/include/bump.h \
  /usr/include/stdio.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
  /usr/include/bits/types/__fpos_t.h /usr/include/bits/types/__mbstate_t.h \

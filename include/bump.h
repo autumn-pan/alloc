@@ -12,4 +12,7 @@ typedef struct
   size_t offset;
 } BumpAllocator;
 
+BumpAllocator *allocator(size_t capacity, size_t block_size);
+void *bump_allocate(BumpAllocator *bump);
+
 #endif

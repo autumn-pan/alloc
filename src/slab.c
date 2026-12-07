@@ -60,11 +60,7 @@ void *slab_allocate(Cache *cache)
     cache->full_slab = slab;
   }
 
-  if(slab->slot->next == slab->slot)
-    printf("hello");
-
   Slot *slot = slab->slot;
   slab->slot = slot->next;
   return (void *)slot;
 }
-
