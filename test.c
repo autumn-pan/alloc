@@ -45,10 +45,19 @@ void test_slab()
 {
   Cache *cache = cache_new(10);
   slab_new(cache);
+  Numbers *n = slab_allocate(cache);
+  Numbers *n2 = slab_allocate(cache);
+
+  n->a = 0;
+  n->b = 5;
+  n2->a = 1;
+  n2->b = 2;
+
+  printf("a: %i, b: %i", n->a, n->b);
+  printf("a: %i, b: %i", n2->a, n2->b);
 }
 
 void main()
 {
   test_slab();
 }
-

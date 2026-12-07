@@ -20,7 +20,7 @@ typedef struct slab {
 } Slab;
 
 typedef struct {
-  Slab *ready_slab;
+  Slab *ready_slab ;
   Slab *full_slab;
   size_t object_size;
   size_t slab_capacity;
@@ -30,5 +30,6 @@ typedef struct {
 
 Cache *cache_new(size_t obj_size);
 void slab_new(Cache *cache);
+void *slab_allocate(Cache *cache);
 
 #endif

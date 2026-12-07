@@ -38,7 +38,7 @@ void slab_new(Cache *cache)
 
   for(int i = 1; i < cache->slab_capacity; i++)
   {
-    current->next = (Slot *)(current + cache->object_size);
+    current->next = (Slot *)(slab->slot + i*cache->object_size);
     current = current->next;
   }
 
@@ -60,7 +60,11 @@ void *slab_allocate(Cache *cache)
     cache->full_slab = slab;
   }
 
+  if(slab->slot->next == slab->slot)
+    printf("hello");
+
   Slot *slot = slab->slot;
   slab->slot = slot->next;
   return (void *)slot;
 }
+
